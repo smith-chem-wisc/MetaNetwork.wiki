@@ -22,4 +22,4 @@ This method requires only copying and pasting the code in this tutorial. It is s
 `install.packages(shiny)`
 5. Run this code every time you run MetaNetwork for the first time in a session (i.e. the first time you open R after it's been closed): 
 `library(shiny)`
-6. Enter the command `runGitHub("MetaNetwork", "smith-chem-wisc", ref = "main")` to start MetaNetwork. 
+6. Enter the command `runGitHub("MetaNetwork", "smith-chem-wisc", ref = "main", destdir = {desired path to store downloaded app + path})` to start MetaNetwork. 
