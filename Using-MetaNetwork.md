@@ -10,7 +10,7 @@ All subsequent columns should contain protein intensity values from each experim
 ### 2. Experimental file format
 The experimental file has two columns. The rows of the first column should contain the unique identifiers of each column from the Data file. The rows of the second columns are used to describe the sample. The first column should be identified as "SampleID", and the second column should be identified as "Experiment". In the example GroupsFile.csv file from the vignette's folder, the rows of the Sample column correspond to the names from the ProstateCancerDataUpload.csv file. The corresponding tissue type can be found in the rows of the Experiment column. For sample A_NAT_151, the Experiment column tells us that it is an Aggressive Normal tissue.
 
-### 3. UniProt Database
+### 3. UniProt Accession, Gene Symbol, and Protein Names File
 The Uniprot Data Table file is named H SAPIENS DATABASE.tab. It contains a tab separated file downloaded from UniProt that contains three columns: Protein Name, Gene Name and Entry (corresponding to the UniProt accession). 
 
 ### 4. WGCNA parameters selection
