@@ -39,3 +39,5 @@ _Number of preclustering centers_ Controls the initial number of k-means centers
 
 ## Submission 
 After uploading data and modifying settings, click the submit button. The workflow will begin only if all required fields are filled. Messages from MetaNetwork will be displayed in the R console rather than the MetaNetwork GUI. Upon completion of the WGCNA workflow, a message will be displayed underneath the data preview. 
+
+
