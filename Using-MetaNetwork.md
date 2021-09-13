@@ -1,3 +1,15 @@
+# Overview
+One of the most difficult parts of a proteomics experiment is the data interpretation. Due to the sheer number of proteins identified, filtering out the most important proteins underlying biological changes across experimental conditions is required. By applying statistical and fold-change cut-offs, the large list of proteins can be filtered to a manageable size, but at the cost of discarding the majority of proteins. 
+
+In contrast, MetaNetwork clusters related proteins into "modules" where each module contains proteins related by their weighted adjacency, a modified form of the correlation coefficient where weighting reduces the number of spurious correlations. By looking at how each module behaves across samples, important clusters of proteins can be identified. The "expression" of a module can be shown using a "module eigenprotein," calculated by taking the first principal component of all the proteins' expression in the module. 
+
+After identifying modules that have statistically significant differences in module eigenprotein expression across experimental conditions, it is useful to identify the biological role of the module, accomplished by using MetaNetwork functional annotation enrichment features. Looking at the most enriched functional annotation terms can quickly identify biological, enabling hypothesis generation or a more streamlined approach to data analysis using differential expression. 
+
+## Glossary
+**Sample**- A biological replicate in any experimental condition. 
+**Module**- A group of proteins clustered by weighted adjacency. 
+**Module Eigenprotein (ME)**- A value analogous to module expression, calculated by taking the first principal component of protein expression across samples in each module.
+
 # WGCNA Workflow
 
 MetaNetwork requires 3 files: data, experimental groups, and a UniProt database with protein accessions and protein names. 
