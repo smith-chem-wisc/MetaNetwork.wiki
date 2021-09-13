@@ -7,8 +7,11 @@ After identifying modules that have statistically significant differences in mod
 
 ## Glossary
 **Sample**- A biological replicate in any experimental condition. 
+
 **Module**- A group of proteins clustered by weighted adjacency. 
+
 **Module Eigenprotein (ME)**- A value analogous to module expression, calculated by taking the first principal component of protein expression across samples in each module.
+
 
 # WGCNA Workflow
 
