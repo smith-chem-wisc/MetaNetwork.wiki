@@ -18,7 +18,7 @@ After identifying modules that have statistically significant differences in mod
 MetaNetwork requires 3 files: data, experimental groups, and a UniProt database with protein accessions and protein names. 
 
 ### 1. Data file format. 
-The data file should be structured so that the first column contains UniProt accessions. The next columns can contain any identifying information, notes, etc., so long as the Non-data columns parameter is set to match the total number of columns that do not contain data. In the vignette data folder, the ProstateCancerDataUpload.csv file contains imputed, log2-transformed, normalized data to be analyzed. The columns in the ProstateCancerDataUpload.csv file contain only a column of UniProt accession values as the first column. Therefore, we would set the Non-data columns parameter to 1. If the second column contained something like Gene Symbols and the third column contained Entrez IDs, we would set the Non-data columns parameter to 3. 
+The data file should be structured so that the first column contains UniProt accessions. The next columns can contain any identifying information, notes, etc. In the vignette data folder, the ProstateCancerDataUpload.csv file contains imputed, log2-transformed, normalized data to be analyzed. The columns in the ProstateCancerDataUpload.csv file contain only a column of UniProt accession values as the first column. Therefore, we would set the Non-data columns parameter to 1. If the second column contained something like Gene Symbols and the third column contained Entrez IDs, we would set the Non-data columns parameter to 3. 
 
 All subsequent columns should contain protein intensity values from each experiment. Each column should have a unique column name. 
 
